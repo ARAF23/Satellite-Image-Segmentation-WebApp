@@ -4,11 +4,15 @@ import matplotlib.pyplot as plt
 from ultralytics import YOLO
 import os
 
-# Load all models
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, "v7.pt")
+
+shared_model = YOLO(MODEL_PATH)
+
 models = {
-    "YOLOv7": YOLO("v7.pt"),
-    "YOLOv8": YOLO("v7.pt"),
-    "YOLOv9": YOLO("v7.pt")
+    "YOLOv7": shared_model,
+    "YOLOv8": shared_model,
+    "YOLOv9": shared_model
 }
 
 def predict_and_analyze_two(model_name, img1, img2, conf_threshold, iou_threshold, show_labels, show_boxes):
