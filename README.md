@@ -4,7 +4,7 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-Computer%20Vision-blue?style=for-the-badge)
-
+[![Live Demo](https://img.shields.io/badge/Hugging%20Face-Live%20Demo-FFD21E?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/Araf23/Satellite-Image-Segmentation)
 ## Overview
 
 An AI-powered web application for satellite image segmentation, object detection, and visual analytics using deep learning models.
