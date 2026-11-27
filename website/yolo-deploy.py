@@ -7,8 +7,8 @@ import os
 # Load all models
 models = {
     "YOLOv7": YOLO("v7.pt"),
-    "YOLOv8": YOLO("v8.pt"),
-    "YOLOv9": YOLO("v9.pt")
+    "YOLOv8": YOLO("v7.pt"),
+    "YOLOv9": YOLO("v7.pt")
 }
 
 def predict_and_analyze_two(model_name, img1, img2, conf_threshold, iou_threshold, show_labels, show_boxes):
