@@ -1,12 +1,66 @@
-A user-friendly web application that integrates YOLO-based object detection and segmentation models. Upload images to get predictions with segmented masks and automatically generate insightful charts from the analysis. Built with Flask and Python for seamless deployment and usage.
+# Satellite Image Segmentation WebApp
 
-To run this web application, ensure you have the following dependencies installed:
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-Computer%20Vision-blue?style=for-the-badge)
 
-Python 3.8+
-Gradio (for interactive user interfaces)
-Pillow (for image processing)
-Matplotlib (for generating charts)
-Ultralytics (for YOLO integration)
-Flask (for hosting the web application)
-Numpy (for numerical operations)
-Pandas (optional, for advanced data handling and charting)
+## Overview
+
+An AI-powered web application for satellite image segmentation, object detection, and visual analytics using deep learning models.
+
+## Features
+
+- Satellite image upload and processing
+- YOLO-based object detection
+- Image segmentation and mask visualization
+- Automated analytical charts
+- Interactive web interface
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Flask | Web application backend |
+| Gradio | Interactive interface |
+| Ultralytics YOLO | Object detection and segmentation |
+| Pillow | Image processing |
+| Matplotlib | Data visualization |
+| NumPy | Numerical operations |
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ARAF23/Satellite-Image-Segmentation-WebApp.git
+cd Satellite-Image-Segmentation-WebApp
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Project Structure
+
+```text
+Satellite-Image-Segmentation-WebApp/
+├── website/
+├── requirements.txt
+└── README.md
+```
+
+## Applications
+
+- Remote sensing
+- Satellite imagery analysis
+- Land-use analysis
+- Geospatial research
+- Computer vision research
+
+## Author
+
+Developed by [Rezwan Ul Alam](https://github.com/ARAF23).
