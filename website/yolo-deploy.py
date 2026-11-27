@@ -100,7 +100,12 @@ with gr.Blocks() as app:
 
     # Top controls
     with gr.Row():
-        model_selection = gr.Dropdown(choices=["YOLOv7", "YOLOv8", "YOLOv9"], label="Select Model")
+        model_selection = gr.Dropdown(
+            choices=["YOLOv7", "YOLOv8", "YOLOv9"],
+            value="YOLOv7",
+            label="Select Model",
+            info="All options currently use the same demo checkpoint."
+        )
         confidence = gr.Slider(minimum=0, maximum=1, value=0.25, label="Confidence threshold")
         iou = gr.Slider(minimum=0, maximum=1, value=0.45, label="IoU threshold")
         show_labels = gr.Checkbox(value=True, label="Show Labels")
@@ -132,4 +137,7 @@ with gr.Blocks() as app:
     )
 
 if __name__ == "__main__":
-    app.launch()
+    app.launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860))
+    )
